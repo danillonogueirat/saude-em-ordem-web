@@ -1,0 +1,25 @@
+# dependencias
+node_modules/
+
+# next.js
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# ambiente (segredos nunca versionados)
+.env*
+!.env.example
+
+# local (dado real, rascunhos)
+local/
+
+# logs
+*.log
+
+# diversos
+.DS_Store
+*.pem
+.vercel
+coverage/

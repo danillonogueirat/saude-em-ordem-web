@@ -1,0 +1,15 @@
+{
+  "name": "Saúde em Ordem",
+  "short_name": "Saúde em Ordem",
+  "description": "Painel de saúde da família.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#1b7f6b",
+  "icons": [
+    { "src": "/icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icones/icone.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
